@@ -1,0 +1,52 @@
+{
+  "result": "NG",
+  "timestamp": "2025-12-15 11:15:07",
+  "h5_path": "./dataset/mahjong_2023.h5",
+  "total_samples": 74682765,
+  "split_counts": {
+    "train": 59729468,
+    "valid": 7468626,
+    "test": 7484671
+  },
+  "checks": [
+    {
+      "name": "A_Structure",
+      "status": "OK",
+      "message": "構造検査OK",
+      "details": {
+        "train_X_river_shape": "(59729468, 4, 24)",
+        "train_X_dora_shape": "(59729468, 5)",
+        "train_X_meta_shape": "(59729468, 8)",
+        "train_X_hand_chunks": "(1024, 37)",
+        "train_X_hand_compression": "gzip",
+        "train_y_chunks": "(1024,)",
+        "train_y_compression": "gzip",
+        "valid_X_river_shape": "(7468626, 4, 24)",
+        "valid_X_dora_shape": "(7468626, 5)",
+        "valid_X_meta_shape": "(7468626, 8)",
+        "valid_X_hand_chunks": "(1024, 37)",
+        "valid_X_hand_compression": "gzip",
+        "valid_y_chunks": "(1024,)",
+        "valid_y_compression": "gzip",
+        "test_X_river_shape": "(7484671, 4, 24)",
+        "test_X_dora_shape": "(7484671, 5)",
+        "test_X_meta_shape": "(7484671, 8)",
+        "test_X_hand_chunks": "(1024, 37)",
+        "test_X_hand_compression": "gzip",
+        "test_y_chunks": "(1024,)",
+        "test_y_compression": "gzip"
+      }
+    },
+    {
+      "name": "FileOpen",
+      "status": "NG",
+      "message": "ファイル読み込みエラー: Indexing elements must be in increasing order",
+      "details": {}
+    }
+  ],
+  "errors": [
+    "[FileOpen] ファイル読み込みエラー: Indexing elements must be in increasing order"
+  ],
+  "warnings": [],
+  "ng_samples": []
+}

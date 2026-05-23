@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+myenv/
+
+# 大容量データ（GitHub上限のため除外）
+*.h5
+*.hdf5
+dataset/tensor_data/
+output/
+logs/
+reports/
+plots/
+checkpoints/
+
+# 学習済みモデル
+*.pt
+*.pth
+*.ckpt
+
+# ログ・一時ファイル
+*.log
+nohup.out
+.DS_Store
+
+# 牌譜XML（別途 xml_logs_20xx/ に保存）
+xml_logs/
+**/xml_logs/*.xml
+
+# 環境・秘密情報
+.env
+*.pem
